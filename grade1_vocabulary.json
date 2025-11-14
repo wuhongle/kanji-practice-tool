@@ -1,0 +1,2573 @@
+{
+  "一": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "一日",
+        "reading": "いちにち",
+        "kanji_info": [
+          {"char": "一", "grade": 1, "out_of_grade": false},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "一年",
+        "reading": "いちねん",
+        "kanji_info": [
+          {"char": "一", "grade": 1, "out_of_grade": false},
+          {"char": "年", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "一人",
+        "reading": "ひとり",
+        "kanji_info": [
+          {"char": "一", "grade": 1, "out_of_grade": false},
+          {"char": "人", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "一つ",
+        "reading": "ひとつ",
+        "kanji_info": [
+          {"char": "一", "grade": 1, "out_of_grade": false},
+          {"char": "つ", "grade": 0, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "右": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "右手",
+        "reading": "みぎて",
+        "kanji_info": [
+          {"char": "右", "grade": 1, "out_of_grade": false},
+          {"char": "手", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "右足",
+        "reading": "みぎあし",
+        "kanji_info": [
+          {"char": "右", "grade": 1, "out_of_grade": false},
+          {"char": "足", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "左右",
+        "reading": "さゆう",
+        "kanji_info": [
+          {"char": "左", "grade": 1, "out_of_grade": false},
+          {"char": "右", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "雨": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "雨水",
+        "reading": "あまみず",
+        "kanji_info": [
+          {"char": "雨", "grade": 1, "out_of_grade": false},
+          {"char": "水", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "大雨",
+        "reading": "おおあめ",
+        "kanji_info": [
+          {"char": "大", "grade": 1, "out_of_grade": false},
+          {"char": "雨", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "小雨",
+        "reading": "こさめ",
+        "kanji_info": [
+          {"char": "小", "grade": 1, "out_of_grade": false},
+          {"char": "雨", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "円": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "百円",
+        "reading": "ひゃくえん",
+        "kanji_info": [
+          {"char": "百", "grade": 1, "out_of_grade": false},
+          {"char": "円", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "千円",
+        "reading": "せんえん",
+        "kanji_info": [
+          {"char": "千", "grade": 1, "out_of_grade": false},
+          {"char": "円", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "五円",
+        "reading": "ごえん",
+        "kanji_info": [
+          {"char": "五", "grade": 1, "out_of_grade": false},
+          {"char": "円", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "十円",
+        "reading": "じゅうえん",
+        "kanji_info": [
+          {"char": "十", "grade": 1, "out_of_grade": false},
+          {"char": "円", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "王": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "王子",
+        "reading": "おうじ",
+        "kanji_info": [
+          {"char": "王", "grade": 1, "out_of_grade": false},
+          {"char": "子", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "王様",
+        "reading": "おうさま",
+        "kanji_info": [
+          {"char": "王", "grade": 1, "out_of_grade": false},
+          {"char": "様", "grade": 3, "out_of_grade": true}
+        ]
+      },
+      {
+        "word": "女王",
+        "reading": "じょおう",
+        "kanji_info": [
+          {"char": "女", "grade": 1, "out_of_grade": false},
+          {"char": "王", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "音": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "音楽",
+        "reading": "おんがく",
+        "kanji_info": [
+          {"char": "音", "grade": 1, "out_of_grade": false},
+          {"char": "楽", "grade": 2, "out_of_grade": true}
+        ]
+      },
+      {
+        "word": "足音",
+        "reading": "あしおと",
+        "kanji_info": [
+          {"char": "足", "grade": 1, "out_of_grade": false},
+          {"char": "音", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "雨音",
+        "reading": "あまおと",
+        "kanji_info": [
+          {"char": "雨", "grade": 1, "out_of_grade": false},
+          {"char": "音", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "下": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "下校",
+        "reading": "げこう",
+        "kanji_info": [
+          {"char": "下", "grade": 1, "out_of_grade": false},
+          {"char": "校", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "木の下",
+        "reading": "きのした",
+        "kanji_info": [
+          {"char": "木", "grade": 1, "out_of_grade": false},
+          {"char": "の", "grade": 0, "out_of_grade": false},
+          {"char": "下", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "川下",
+        "reading": "かわしも",
+        "kanji_info": [
+          {"char": "川", "grade": 1, "out_of_grade": false},
+          {"char": "下", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "火": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "火山",
+        "reading": "かざん",
+        "kanji_info": [
+          {"char": "火", "grade": 1, "out_of_grade": false},
+          {"char": "山", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "火曜日",
+        "reading": "かようび",
+        "kanji_info": [
+          {"char": "火", "grade": 1, "out_of_grade": false},
+          {"char": "曜", "grade": 2, "out_of_grade": true},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "花火",
+        "reading": "はなび",
+        "kanji_info": [
+          {"char": "花", "grade": 1, "out_of_grade": false},
+          {"char": "火", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "花": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "花火",
+        "reading": "はなび",
+        "kanji_info": [
+          {"char": "花", "grade": 1, "out_of_grade": false},
+          {"char": "火", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "生花",
+        "reading": "いけばな",
+        "kanji_info": [
+          {"char": "生", "grade": 1, "out_of_grade": false},
+          {"char": "花", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "花見",
+        "reading": "はなみ",
+        "kanji_info": [
+          {"char": "花", "grade": 1, "out_of_grade": false},
+          {"char": "見", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "草花",
+        "reading": "くさばな",
+        "kanji_info": [
+          {"char": "草", "grade": 1, "out_of_grade": false},
+          {"char": "花", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "貝": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "貝がら",
+        "reading": "かいがら",
+        "kanji_info": [
+          {"char": "貝", "grade": 1, "out_of_grade": false},
+          {"char": "が", "grade": 0, "out_of_grade": false},
+          {"char": "ら", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "二枚貝",
+        "reading": "にまいがい",
+        "kanji_info": [
+          {"char": "二", "grade": 1, "out_of_grade": false},
+          {"char": "枚", "grade": 6, "out_of_grade": true},
+          {"char": "貝", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "学": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "学校",
+        "reading": "がっこう",
+        "kanji_info": [
+          {"char": "学", "grade": 1, "out_of_grade": false},
+          {"char": "校", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "学生",
+        "reading": "がくせい",
+        "kanji_info": [
+          {"char": "学", "grade": 1, "out_of_grade": false},
+          {"char": "生", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "小学校",
+        "reading": "しょうがっこう",
+        "kanji_info": [
+          {"char": "小", "grade": 1, "out_of_grade": false},
+          {"char": "学", "grade": 1, "out_of_grade": false},
+          {"char": "校", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "中学校",
+        "reading": "ちゅうがっこう",
+        "kanji_info": [
+          {"char": "中", "grade": 1, "out_of_grade": false},
+          {"char": "学", "grade": 1, "out_of_grade": false},
+          {"char": "校", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "気": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "天気",
+        "reading": "てんき",
+        "kanji_info": [
+          {"char": "天", "grade": 1, "out_of_grade": false},
+          {"char": "気", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "元気",
+        "reading": "げんき",
+        "kanji_info": [
+          {"char": "元", "grade": 2, "out_of_grade": true},
+          {"char": "気", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "人気",
+        "reading": "にんき",
+        "kanji_info": [
+          {"char": "人", "grade": 1, "out_of_grade": false},
+          {"char": "気", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "九": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "九日",
+        "reading": "ここのか",
+        "kanji_info": [
+          {"char": "九", "grade": 1, "out_of_grade": false},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "九月",
+        "reading": "くがつ",
+        "kanji_info": [
+          {"char": "九", "grade": 1, "out_of_grade": false},
+          {"char": "月", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "九時",
+        "reading": "くじ",
+        "kanji_info": [
+          {"char": "九", "grade": 1, "out_of_grade": false},
+          {"char": "時", "grade": 2, "out_of_grade": true}
+        ]
+      }
+    ]
+  },
+  "休": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "休日",
+        "reading": "きゅうじつ",
+        "kanji_info": [
+          {"char": "休", "grade": 1, "out_of_grade": false},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "休み",
+        "reading": "やすみ",
+        "kanji_info": [
+          {"char": "休", "grade": 1, "out_of_grade": false},
+          {"char": "み", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "夏休み",
+        "reading": "なつやすみ",
+        "kanji_info": [
+          {"char": "夏", "grade": 2, "out_of_grade": true},
+          {"char": "休", "grade": 1, "out_of_grade": false},
+          {"char": "み", "grade": 0, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "玉": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "玉入れ",
+        "reading": "たまいれ",
+        "kanji_info": [
+          {"char": "玉", "grade": 1, "out_of_grade": false},
+          {"char": "入", "grade": 1, "out_of_grade": false},
+          {"char": "れ", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "水玉",
+        "reading": "みずたま",
+        "kanji_info": [
+          {"char": "水", "grade": 1, "out_of_grade": false},
+          {"char": "玉", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "目玉",
+        "reading": "めだま",
+        "kanji_info": [
+          {"char": "目", "grade": 1, "out_of_grade": false},
+          {"char": "玉", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "金": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "金曜日",
+        "reading": "きんようび",
+        "kanji_info": [
+          {"char": "金", "grade": 1, "out_of_grade": false},
+          {"char": "曜", "grade": 2, "out_of_grade": true},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "金色",
+        "reading": "きんいろ",
+        "kanji_info": [
+          {"char": "金", "grade": 1, "out_of_grade": false},
+          {"char": "色", "grade": 2, "out_of_grade": true}
+        ]
+      },
+      {
+        "word": "金魚",
+        "reading": "きんぎょ",
+        "kanji_info": [
+          {"char": "金", "grade": 1, "out_of_grade": false},
+          {"char": "魚", "grade": 2, "out_of_grade": true}
+        ]
+      }
+    ]
+  },
+  "空": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "青空",
+        "reading": "あおぞら",
+        "kanji_info": [
+          {"char": "青", "grade": 1, "out_of_grade": false},
+          {"char": "空", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "空気",
+        "reading": "くうき",
+        "kanji_info": [
+          {"char": "空", "grade": 1, "out_of_grade": false},
+          {"char": "気", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "空き",
+        "reading": "あき",
+        "kanji_info": [
+          {"char": "空", "grade": 1, "out_of_grade": false},
+          {"char": "き", "grade": 0, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "月": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "月曜日",
+        "reading": "げつようび",
+        "kanji_info": [
+          {"char": "月", "grade": 1, "out_of_grade": false},
+          {"char": "曜", "grade": 2, "out_of_grade": true},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "一月",
+        "reading": "いちがつ",
+        "kanji_info": [
+          {"char": "一", "grade": 1, "out_of_grade": false},
+          {"char": "月", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "三日月",
+        "reading": "みかづき",
+        "kanji_info": [
+          {"char": "三", "grade": 1, "out_of_grade": false},
+          {"char": "日", "grade": 1, "out_of_grade": false},
+          {"char": "月", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "正月",
+        "reading": "しょうがつ",
+        "kanji_info": [
+          {"char": "正", "grade": 1, "out_of_grade": false},
+          {"char": "月", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "犬": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "子犬",
+        "reading": "こいぬ",
+        "kanji_info": [
+          {"char": "子", "grade": 1, "out_of_grade": false},
+          {"char": "犬", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "犬小屋",
+        "reading": "いぬごや",
+        "kanji_info": [
+          {"char": "犬", "grade": 1, "out_of_grade": false},
+          {"char": "小", "grade": 1, "out_of_grade": false},
+          {"char": "屋", "grade": 3, "out_of_grade": true}
+        ]
+      },
+      {
+        "word": "番犬",
+        "reading": "ばんけん",
+        "kanji_info": [
+          {"char": "番", "grade": 2, "out_of_grade": true},
+          {"char": "犬", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "見": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "見る",
+        "reading": "みる",
+        "kanji_info": [
+          {"char": "見", "grade": 1, "out_of_grade": false},
+          {"char": "る", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "花見",
+        "reading": "はなみ",
+        "kanji_info": [
+          {"char": "花", "grade": 1, "out_of_grade": false},
+          {"char": "見", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "月見",
+        "reading": "つきみ",
+        "kanji_info": [
+          {"char": "月", "grade": 1, "out_of_grade": false},
+          {"char": "見", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "五": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "五日",
+        "reading": "いつか",
+        "kanji_info": [
+          {"char": "五", "grade": 1, "out_of_grade": false},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "五月",
+        "reading": "ごがつ",
+        "kanji_info": [
+          {"char": "五", "grade": 1, "out_of_grade": false},
+          {"char": "月", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "五円",
+        "reading": "ごえん",
+        "kanji_info": [
+          {"char": "五", "grade": 1, "out_of_grade": false},
+          {"char": "円", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "五十",
+        "reading": "ごじゅう",
+        "kanji_info": [
+          {"char": "五", "grade": 1, "out_of_grade": false},
+          {"char": "十", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "口": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "入口",
+        "reading": "いりぐち",
+        "kanji_info": [
+          {"char": "入", "grade": 1, "out_of_grade": false},
+          {"char": "口", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "出口",
+        "reading": "でぐち",
+        "kanji_info": [
+          {"char": "出", "grade": 1, "out_of_grade": false},
+          {"char": "口", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "川口",
+        "reading": "かわぐち",
+        "kanji_info": [
+          {"char": "川", "grade": 1, "out_of_grade": false},
+          {"char": "口", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "校": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "学校",
+        "reading": "がっこう",
+        "kanji_info": [
+          {"char": "学", "grade": 1, "out_of_grade": false},
+          {"char": "校", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "小学校",
+        "reading": "しょうがっこう",
+        "kanji_info": [
+          {"char": "小", "grade": 1, "out_of_grade": false},
+          {"char": "学", "grade": 1, "out_of_grade": false},
+          {"char": "校", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "下校",
+        "reading": "げこう",
+        "kanji_info": [
+          {"char": "下", "grade": 1, "out_of_grade": false},
+          {"char": "校", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "左": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "左手",
+        "reading": "ひだりて",
+        "kanji_info": [
+          {"char": "左", "grade": 1, "out_of_grade": false},
+          {"char": "手", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "左足",
+        "reading": "ひだりあし",
+        "kanji_info": [
+          {"char": "左", "grade": 1, "out_of_grade": false},
+          {"char": "足", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "左右",
+        "reading": "さゆう",
+        "kanji_info": [
+          {"char": "左", "grade": 1, "out_of_grade": false},
+          {"char": "右", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "三": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "三日",
+        "reading": "みっか",
+        "kanji_info": [
+          {"char": "三", "grade": 1, "out_of_grade": false},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "三月",
+        "reading": "さんがつ",
+        "kanji_info": [
+          {"char": "三", "grade": 1, "out_of_grade": false},
+          {"char": "月", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "三つ",
+        "reading": "みっつ",
+        "kanji_info": [
+          {"char": "三", "grade": 1, "out_of_grade": false},
+          {"char": "つ", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "三人",
+        "reading": "さんにん",
+        "kanji_info": [
+          {"char": "三", "grade": 1, "out_of_grade": false},
+          {"char": "人", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "山": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "山川",
+        "reading": "やまかわ",
+        "kanji_info": [
+          {"char": "山", "grade": 1, "out_of_grade": false},
+          {"char": "川", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "火山",
+        "reading": "かざん",
+        "kanji_info": [
+          {"char": "火", "grade": 1, "out_of_grade": false},
+          {"char": "山", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "山林",
+        "reading": "さんりん",
+        "kanji_info": [
+          {"char": "山", "grade": 1, "out_of_grade": false},
+          {"char": "林", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "山田",
+        "reading": "やまだ",
+        "kanji_info": [
+          {"char": "山", "grade": 1, "out_of_grade": false},
+          {"char": "田", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "子": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "子犬",
+        "reading": "こいぬ",
+        "kanji_info": [
+          {"char": "子", "grade": 1, "out_of_grade": false},
+          {"char": "犬", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "王子",
+        "reading": "おうじ",
+        "kanji_info": [
+          {"char": "王", "grade": 1, "out_of_grade": false},
+          {"char": "子", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "男の子",
+        "reading": "おとこのこ",
+        "kanji_info": [
+          {"char": "男", "grade": 1, "out_of_grade": false},
+          {"char": "の", "grade": 0, "out_of_grade": false},
+          {"char": "子", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "女の子",
+        "reading": "おんなのこ",
+        "kanji_info": [
+          {"char": "女", "grade": 1, "out_of_grade": false},
+          {"char": "の", "grade": 0, "out_of_grade": false},
+          {"char": "子", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "四": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "四日",
+        "reading": "よっか",
+        "kanji_info": [
+          {"char": "四", "grade": 1, "out_of_grade": false},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "四月",
+        "reading": "しがつ",
+        "kanji_info": [
+          {"char": "四", "grade": 1, "out_of_grade": false},
+          {"char": "月", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "四つ",
+        "reading": "よっつ",
+        "kanji_info": [
+          {"char": "四", "grade": 1, "out_of_grade": false},
+          {"char": "つ", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "四十",
+        "reading": "よんじゅう",
+        "kanji_info": [
+          {"char": "四", "grade": 1, "out_of_grade": false},
+          {"char": "十", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "糸": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "糸車",
+        "reading": "いとぐるま",
+        "kanji_info": [
+          {"char": "糸", "grade": 1, "out_of_grade": false},
+          {"char": "車", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "白糸",
+        "reading": "しらいと",
+        "kanji_info": [
+          {"char": "白", "grade": 1, "out_of_grade": false},
+          {"char": "糸", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "赤糸",
+        "reading": "あかいと",
+        "kanji_info": [
+          {"char": "赤", "grade": 1, "out_of_grade": false},
+          {"char": "糸", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "字": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "文字",
+        "reading": "もじ",
+        "kanji_info": [
+          {"char": "文", "grade": 1, "out_of_grade": false},
+          {"char": "字", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "数字",
+        "reading": "すうじ",
+        "kanji_info": [
+          {"char": "数", "grade": 2, "out_of_grade": true},
+          {"char": "字", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "名字",
+        "reading": "みょうじ",
+        "kanji_info": [
+          {"char": "名", "grade": 1, "out_of_grade": false},
+          {"char": "字", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "耳": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "耳たぶ",
+        "reading": "みみたぶ",
+        "kanji_info": [
+          {"char": "耳", "grade": 1, "out_of_grade": false},
+          {"char": "た", "grade": 0, "out_of_grade": false},
+          {"char": "ぶ", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "早耳",
+        "reading": "はやみみ",
+        "kanji_info": [
+          {"char": "早", "grade": 1, "out_of_grade": false},
+          {"char": "耳", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "七": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "七日",
+        "reading": "なのか",
+        "kanji_info": [
+          {"char": "七", "grade": 1, "out_of_grade": false},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "七月",
+        "reading": "しちがつ",
+        "kanji_info": [
+          {"char": "七", "grade": 1, "out_of_grade": false},
+          {"char": "月", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "七つ",
+        "reading": "ななつ",
+        "kanji_info": [
+          {"char": "七", "grade": 1, "out_of_grade": false},
+          {"char": "つ", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "七十",
+        "reading": "ななじゅう",
+        "kanji_info": [
+          {"char": "七", "grade": 1, "out_of_grade": false},
+          {"char": "十", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "車": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "車道",
+        "reading": "しゃどう",
+        "kanji_info": [
+          {"char": "車", "grade": 1, "out_of_grade": false},
+          {"char": "道", "grade": 2, "out_of_grade": true}
+        ]
+      },
+      {
+        "word": "自転車",
+        "reading": "じてんしゃ",
+        "kanji_info": [
+          {"char": "自", "grade": 2, "out_of_grade": true},
+          {"char": "転", "grade": 3, "out_of_grade": true},
+          {"char": "車", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "水車",
+        "reading": "すいしゃ",
+        "kanji_info": [
+          {"char": "水", "grade": 1, "out_of_grade": false},
+          {"char": "車", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "糸車",
+        "reading": "いとぐるま",
+        "kanji_info": [
+          {"char": "糸", "grade": 1, "out_of_grade": false},
+          {"char": "車", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "手": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "右手",
+        "reading": "みぎて",
+        "kanji_info": [
+          {"char": "右", "grade": 1, "out_of_grade": false},
+          {"char": "手", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "左手",
+        "reading": "ひだりて",
+        "kanji_info": [
+          {"char": "左", "grade": 1, "out_of_grade": false},
+          {"char": "手", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "手足",
+        "reading": "てあし",
+        "kanji_info": [
+          {"char": "手", "grade": 1, "out_of_grade": false},
+          {"char": "足", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "上手",
+        "reading": "じょうず",
+        "kanji_info": [
+          {"char": "上", "grade": 1, "out_of_grade": false},
+          {"char": "手", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "十": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "十日",
+        "reading": "とおか",
+        "kanji_info": [
+          {"char": "十", "grade": 1, "out_of_grade": false},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "十月",
+        "reading": "じゅうがつ",
+        "kanji_info": [
+          {"char": "十", "grade": 1, "out_of_grade": false},
+          {"char": "月", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "十円",
+        "reading": "じゅうえん",
+        "kanji_info": [
+          {"char": "十", "grade": 1, "out_of_grade": false},
+          {"char": "円", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "二十",
+        "reading": "にじゅう",
+        "kanji_info": [
+          {"char": "二", "grade": 1, "out_of_grade": false},
+          {"char": "十", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "出": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "出口",
+        "reading": "でぐち",
+        "kanji_info": [
+          {"char": "出", "grade": 1, "out_of_grade": false},
+          {"char": "口", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "出る",
+        "reading": "でる",
+        "kanji_info": [
+          {"char": "出", "grade": 1, "out_of_grade": false},
+          {"char": "る", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "日の出",
+        "reading": "ひので",
+        "kanji_info": [
+          {"char": "日", "grade": 1, "out_of_grade": false},
+          {"char": "の", "grade": 0, "out_of_grade": false},
+          {"char": "出", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "女": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "女王",
+        "reading": "じょおう",
+        "kanji_info": [
+          {"char": "女", "grade": 1, "out_of_grade": false},
+          {"char": "王", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "女の子",
+        "reading": "おんなのこ",
+        "kanji_info": [
+          {"char": "女", "grade": 1, "out_of_grade": false},
+          {"char": "の", "grade": 0, "out_of_grade": false},
+          {"char": "子", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "女の人",
+        "reading": "おんなのひと",
+        "kanji_info": [
+          {"char": "女", "grade": 1, "out_of_grade": false},
+          {"char": "の", "grade": 0, "out_of_grade": false},
+          {"char": "人", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "小": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "小学校",
+        "reading": "しょうがっこう",
+        "kanji_info": [
+          {"char": "小", "grade": 1, "out_of_grade": false},
+          {"char": "学", "grade": 1, "out_of_grade": false},
+          {"char": "校", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "小雨",
+        "reading": "こさめ",
+        "kanji_info": [
+          {"char": "小", "grade": 1, "out_of_grade": false},
+          {"char": "雨", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "小川",
+        "reading": "おがわ",
+        "kanji_info": [
+          {"char": "小", "grade": 1, "out_of_grade": false},
+          {"char": "川", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "小犬",
+        "reading": "こいぬ",
+        "kanji_info": [
+          {"char": "小", "grade": 1, "out_of_grade": false},
+          {"char": "犬", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "上": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "上手",
+        "reading": "じょうず",
+        "kanji_info": [
+          {"char": "上", "grade": 1, "out_of_grade": false},
+          {"char": "手", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "川上",
+        "reading": "かわかみ",
+        "kanji_info": [
+          {"char": "川", "grade": 1, "out_of_grade": false},
+          {"char": "上", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "木の上",
+        "reading": "きのうえ",
+        "kanji_info": [
+          {"char": "木", "grade": 1, "out_of_grade": false},
+          {"char": "の", "grade": 0, "out_of_grade": false},
+          {"char": "上", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "森": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "森林",
+        "reading": "しんりん",
+        "kanji_info": [
+          {"char": "森", "grade": 1, "out_of_grade": false},
+          {"char": "林", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "青森",
+        "reading": "あおもり",
+        "kanji_info": [
+          {"char": "青", "grade": 1, "out_of_grade": false},
+          {"char": "森", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "人": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "一人",
+        "reading": "ひとり",
+        "kanji_info": [
+          {"char": "一", "grade": 1, "out_of_grade": false},
+          {"char": "人", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "二人",
+        "reading": "ふたり",
+        "kanji_info": [
+          {"char": "二", "grade": 1, "out_of_grade": false},
+          {"char": "人", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "三人",
+        "reading": "さんにん",
+        "kanji_info": [
+          {"char": "三", "grade": 1, "out_of_grade": false},
+          {"char": "人", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "人気",
+        "reading": "にんき",
+        "kanji_info": [
+          {"char": "人", "grade": 1, "out_of_grade": false},
+          {"char": "気", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "水": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "水曜日",
+        "reading": "すいようび",
+        "kanji_info": [
+          {"char": "水", "grade": 1, "out_of_grade": false},
+          {"char": "曜", "grade": 2, "out_of_grade": true},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "雨水",
+        "reading": "あまみず",
+        "kanji_info": [
+          {"char": "雨", "grade": 1, "out_of_grade": false},
+          {"char": "水", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "水玉",
+        "reading": "みずたま",
+        "kanji_info": [
+          {"char": "水", "grade": 1, "out_of_grade": false},
+          {"char": "玉", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "水車",
+        "reading": "すいしゃ",
+        "kanji_info": [
+          {"char": "水", "grade": 1, "out_of_grade": false},
+          {"char": "車", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "正": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "正月",
+        "reading": "しょうがつ",
+        "kanji_info": [
+          {"char": "正", "grade": 1, "out_of_grade": false},
+          {"char": "月", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "正しい",
+        "reading": "ただしい",
+        "kanji_info": [
+          {"char": "正", "grade": 1, "out_of_grade": false},
+          {"char": "し", "grade": 0, "out_of_grade": false},
+          {"char": "い", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "正午",
+        "reading": "しょうご",
+        "kanji_info": [
+          {"char": "正", "grade": 1, "out_of_grade": false},
+          {"char": "午", "grade": 2, "out_of_grade": true}
+        ]
+      }
+    ]
+  },
+  "生": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "学生",
+        "reading": "がくせい",
+        "kanji_info": [
+          {"char": "学", "grade": 1, "out_of_grade": false},
+          {"char": "生", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "先生",
+        "reading": "せんせい",
+        "kanji_info": [
+          {"char": "先", "grade": 1, "out_of_grade": false},
+          {"char": "生", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "生花",
+        "reading": "いけばな",
+        "kanji_info": [
+          {"char": "生", "grade": 1, "out_of_grade": false},
+          {"char": "花", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "一年生",
+        "reading": "いちねんせい",
+        "kanji_info": [
+          {"char": "一", "grade": 1, "out_of_grade": false},
+          {"char": "年", "grade": 1, "out_of_grade": false},
+          {"char": "生", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "青": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "青空",
+        "reading": "あおぞら",
+        "kanji_info": [
+          {"char": "青", "grade": 1, "out_of_grade": false},
+          {"char": "空", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "青い",
+        "reading": "あおい",
+        "kanji_info": [
+          {"char": "青", "grade": 1, "out_of_grade": false},
+          {"char": "い", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "青森",
+        "reading": "あおもり",
+        "kanji_info": [
+          {"char": "青", "grade": 1, "out_of_grade": false},
+          {"char": "森", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "夕": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "夕日",
+        "reading": "ゆうひ",
+        "kanji_info": [
+          {"char": "夕", "grade": 1, "out_of_grade": false},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "夕立",
+        "reading": "ゆうだち",
+        "kanji_info": [
+          {"char": "夕", "grade": 1, "out_of_grade": false},
+          {"char": "立", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "夕方",
+        "reading": "ゆうがた",
+        "kanji_info": [
+          {"char": "夕", "grade": 1, "out_of_grade": false},
+          {"char": "方", "grade": 2, "out_of_grade": true}
+        ]
+      }
+    ]
+  },
+  "石": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "石川",
+        "reading": "いしかわ",
+        "kanji_info": [
+          {"char": "石", "grade": 1, "out_of_grade": false},
+          {"char": "川", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "小石",
+        "reading": "こいし",
+        "kanji_info": [
+          {"char": "小", "grade": 1, "out_of_grade": false},
+          {"char": "石", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "白石",
+        "reading": "しらいし",
+        "kanji_info": [
+          {"char": "白", "grade": 1, "out_of_grade": false},
+          {"char": "石", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "赤": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "赤い",
+        "reading": "あかい",
+        "kanji_info": [
+          {"char": "赤", "grade": 1, "out_of_grade": false},
+          {"char": "い", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "赤糸",
+        "reading": "あかいと",
+        "kanji_info": [
+          {"char": "赤", "grade": 1, "out_of_grade": false},
+          {"char": "糸", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "赤ちゃん",
+        "reading": "あかちゃん",
+        "kanji_info": [
+          {"char": "赤", "grade": 1, "out_of_grade": false},
+          {"char": "ち", "grade": 0, "out_of_grade": false},
+          {"char": "ゃ", "grade": 0, "out_of_grade": false},
+          {"char": "ん", "grade": 0, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "千": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "千円",
+        "reading": "せんえん",
+        "kanji_info": [
+          {"char": "千", "grade": 1, "out_of_grade": false},
+          {"char": "円", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "三千",
+        "reading": "さんぜん",
+        "kanji_info": [
+          {"char": "三", "grade": 1, "out_of_grade": false},
+          {"char": "千", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "千葉",
+        "reading": "ちば",
+        "kanji_info": [
+          {"char": "千", "grade": 1, "out_of_grade": false},
+          {"char": "葉", "grade": 3, "out_of_grade": true}
+        ]
+      }
+    ]
+  },
+  "川": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "小川",
+        "reading": "おがわ",
+        "kanji_info": [
+          {"char": "小", "grade": 1, "out_of_grade": false},
+          {"char": "川", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "山川",
+        "reading": "やまかわ",
+        "kanji_info": [
+          {"char": "山", "grade": 1, "out_of_grade": false},
+          {"char": "川", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "川口",
+        "reading": "かわぐち",
+        "kanji_info": [
+          {"char": "川", "grade": 1, "out_of_grade": false},
+          {"char": "口", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "川上",
+        "reading": "かわかみ",
+        "kanji_info": [
+          {"char": "川", "grade": 1, "out_of_grade": false},
+          {"char": "上", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "先": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "先生",
+        "reading": "せんせい",
+        "kanji_info": [
+          {"char": "先", "grade": 1, "out_of_grade": false},
+          {"char": "生", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "先月",
+        "reading": "せんげつ",
+        "kanji_info": [
+          {"char": "先", "grade": 1, "out_of_grade": false},
+          {"char": "月", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "目先",
+        "reading": "めさき",
+        "kanji_info": [
+          {"char": "目", "grade": 1, "out_of_grade": false},
+          {"char": "先", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "早": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "早い",
+        "reading": "はやい",
+        "kanji_info": [
+          {"char": "早", "grade": 1, "out_of_grade": false},
+          {"char": "い", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "早口",
+        "reading": "はやくち",
+        "kanji_info": [
+          {"char": "早", "grade": 1, "out_of_grade": false},
+          {"char": "口", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "早耳",
+        "reading": "はやみみ",
+        "kanji_info": [
+          {"char": "早", "grade": 1, "out_of_grade": false},
+          {"char": "耳", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "草": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "草花",
+        "reading": "くさばな",
+        "kanji_info": [
+          {"char": "草", "grade": 1, "out_of_grade": false},
+          {"char": "花", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "草木",
+        "reading": "くさき",
+        "kanji_info": [
+          {"char": "草", "grade": 1, "out_of_grade": false},
+          {"char": "木", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "水草",
+        "reading": "みずくさ",
+        "kanji_info": [
+          {"char": "水", "grade": 1, "out_of_grade": false},
+          {"char": "草", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "足": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "右足",
+        "reading": "みぎあし",
+        "kanji_info": [
+          {"char": "右", "grade": 1, "out_of_grade": false},
+          {"char": "足", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "左足",
+        "reading": "ひだりあし",
+        "kanji_info": [
+          {"char": "左", "grade": 1, "out_of_grade": false},
+          {"char": "足", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "手足",
+        "reading": "てあし",
+        "kanji_info": [
+          {"char": "手", "grade": 1, "out_of_grade": false},
+          {"char": "足", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "足音",
+        "reading": "あしおと",
+        "kanji_info": [
+          {"char": "足", "grade": 1, "out_of_grade": false},
+          {"char": "音", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "村": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "村人",
+        "reading": "むらびと",
+        "kanji_info": [
+          {"char": "村", "grade": 1, "out_of_grade": false},
+          {"char": "人", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "山村",
+        "reading": "さんそん",
+        "kanji_info": [
+          {"char": "山", "grade": 1, "out_of_grade": false},
+          {"char": "村", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "木村",
+        "reading": "きむら",
+        "kanji_info": [
+          {"char": "木", "grade": 1, "out_of_grade": false},
+          {"char": "村", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "大": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "大雨",
+        "reading": "おおあめ",
+        "kanji_info": [
+          {"char": "大", "grade": 1, "out_of_grade": false},
+          {"char": "雨", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "大きい",
+        "reading": "おおきい",
+        "kanji_info": [
+          {"char": "大", "grade": 1, "out_of_grade": false},
+          {"char": "き", "grade": 0, "out_of_grade": false},
+          {"char": "い", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "大木",
+        "reading": "たいぼく",
+        "kanji_info": [
+          {"char": "大", "grade": 1, "out_of_grade": false},
+          {"char": "木", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "大人",
+        "reading": "おとな",
+        "kanji_info": [
+          {"char": "大", "grade": 1, "out_of_grade": false},
+          {"char": "人", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "男": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "男の子",
+        "reading": "おとこのこ",
+        "kanji_info": [
+          {"char": "男", "grade": 1, "out_of_grade": false},
+          {"char": "の", "grade": 0, "out_of_grade": false},
+          {"char": "子", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "男の人",
+        "reading": "おとこのひと",
+        "kanji_info": [
+          {"char": "男", "grade": 1, "out_of_grade": false},
+          {"char": "の", "grade": 0, "out_of_grade": false},
+          {"char": "人", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "長男",
+        "reading": "ちょうなん",
+        "kanji_info": [
+          {"char": "長", "grade": 2, "out_of_grade": true},
+          {"char": "男", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "竹": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "竹林",
+        "reading": "ちくりん",
+        "kanji_info": [
+          {"char": "竹", "grade": 1, "out_of_grade": false},
+          {"char": "林", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "竹の子",
+        "reading": "たけのこ",
+        "kanji_info": [
+          {"char": "竹", "grade": 1, "out_of_grade": false},
+          {"char": "の", "grade": 0, "out_of_grade": false},
+          {"char": "子", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "青竹",
+        "reading": "あおだけ",
+        "kanji_info": [
+          {"char": "青", "grade": 1, "out_of_grade": false},
+          {"char": "竹", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "中": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "中学校",
+        "reading": "ちゅうがっこう",
+        "kanji_info": [
+          {"char": "中", "grade": 1, "out_of_grade": false},
+          {"char": "学", "grade": 1, "out_of_grade": false},
+          {"char": "校", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "一年中",
+        "reading": "いちねんじゅう",
+        "kanji_info": [
+          {"char": "一", "grade": 1, "out_of_grade": false},
+          {"char": "年", "grade": 1, "out_of_grade": false},
+          {"char": "中", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "田中",
+        "reading": "たなか",
+        "kanji_info": [
+          {"char": "田", "grade": 1, "out_of_grade": false},
+          {"char": "中", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "虫": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "虫取り",
+        "reading": "むしとり",
+        "kanji_info": [
+          {"char": "虫", "grade": 1, "out_of_grade": false},
+          {"char": "取", "grade": 3, "out_of_grade": true},
+          {"char": "り", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "水虫",
+        "reading": "みずむし",
+        "kanji_info": [
+          {"char": "水", "grade": 1, "out_of_grade": false},
+          {"char": "虫", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "虫の音",
+        "reading": "むしのね",
+        "kanji_info": [
+          {"char": "虫", "grade": 1, "out_of_grade": false},
+          {"char": "の", "grade": 0, "out_of_grade": false},
+          {"char": "音", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "町": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "町人",
+        "reading": "ちょうにん",
+        "kanji_info": [
+          {"char": "町", "grade": 1, "out_of_grade": false},
+          {"char": "人", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "下町",
+        "reading": "したまち",
+        "kanji_info": [
+          {"char": "下", "grade": 1, "out_of_grade": false},
+          {"char": "町", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "町田",
+        "reading": "まちだ",
+        "kanji_info": [
+          {"char": "町", "grade": 1, "out_of_grade": false},
+          {"char": "田", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "天": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "天気",
+        "reading": "てんき",
+        "kanji_info": [
+          {"char": "天", "grade": 1, "out_of_grade": false},
+          {"char": "気", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "雨天",
+        "reading": "うてん",
+        "kanji_info": [
+          {"char": "雨", "grade": 1, "out_of_grade": false},
+          {"char": "天", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "青天",
+        "reading": "せいてん",
+        "kanji_info": [
+          {"char": "青", "grade": 1, "out_of_grade": false},
+          {"char": "天", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "田": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "田んぼ",
+        "reading": "たんぼ",
+        "kanji_info": [
+          {"char": "田", "grade": 1, "out_of_grade": false},
+          {"char": "ん", "grade": 0, "out_of_grade": false},
+          {"char": "ぼ", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "山田",
+        "reading": "やまだ",
+        "kanji_info": [
+          {"char": "山", "grade": 1, "out_of_grade": false},
+          {"char": "田", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "田中",
+        "reading": "たなか",
+        "kanji_info": [
+          {"char": "田", "grade": 1, "out_of_grade": false},
+          {"char": "中", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "町田",
+        "reading": "まちだ",
+        "kanji_info": [
+          {"char": "町", "grade": 1, "out_of_grade": false},
+          {"char": "田", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "土": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "土曜日",
+        "reading": "どようび",
+        "kanji_info": [
+          {"char": "土", "grade": 1, "out_of_grade": false},
+          {"char": "曜", "grade": 2, "out_of_grade": true},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "土地",
+        "reading": "とち",
+        "kanji_info": [
+          {"char": "土", "grade": 1, "out_of_grade": false},
+          {"char": "地", "grade": 2, "out_of_grade": true}
+        ]
+      },
+      {
+        "word": "赤土",
+        "reading": "あかつち",
+        "kanji_info": [
+          {"char": "赤", "grade": 1, "out_of_grade": false},
+          {"char": "土", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "二": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "二日",
+        "reading": "ふつか",
+        "kanji_info": [
+          {"char": "二", "grade": 1, "out_of_grade": false},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "二月",
+        "reading": "にがつ",
+        "kanji_info": [
+          {"char": "二", "grade": 1, "out_of_grade": false},
+          {"char": "月", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "二人",
+        "reading": "ふたり",
+        "kanji_info": [
+          {"char": "二", "grade": 1, "out_of_grade": false},
+          {"char": "人", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "二十",
+        "reading": "にじゅう",
+        "kanji_info": [
+          {"char": "二", "grade": 1, "out_of_grade": false},
+          {"char": "十", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "日": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "一日",
+        "reading": "いちにち",
+        "kanji_info": [
+          {"char": "一", "grade": 1, "out_of_grade": false},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "日曜日",
+        "reading": "にちようび",
+        "kanji_info": [
+          {"char": "日", "grade": 1, "out_of_grade": false},
+          {"char": "曜", "grade": 2, "out_of_grade": true},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "夕日",
+        "reading": "ゆうひ",
+        "kanji_info": [
+          {"char": "夕", "grade": 1, "out_of_grade": false},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "休日",
+        "reading": "きゅうじつ",
+        "kanji_info": [
+          {"char": "休", "grade": 1, "out_of_grade": false},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "入": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "入口",
+        "reading": "いりぐち",
+        "kanji_info": [
+          {"char": "入", "grade": 1, "out_of_grade": false},
+          {"char": "口", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "入る",
+        "reading": "はいる",
+        "kanji_info": [
+          {"char": "入", "grade": 1, "out_of_grade": false},
+          {"char": "る", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "玉入れ",
+        "reading": "たまいれ",
+        "kanji_info": [
+          {"char": "玉", "grade": 1, "out_of_grade": false},
+          {"char": "入", "grade": 1, "out_of_grade": false},
+          {"char": "れ", "grade": 0, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "年": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "一年",
+        "reading": "いちねん",
+        "kanji_info": [
+          {"char": "一", "grade": 1, "out_of_grade": false},
+          {"char": "年", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "一年生",
+        "reading": "いちねんせい",
+        "kanji_info": [
+          {"char": "一", "grade": 1, "out_of_grade": false},
+          {"char": "年", "grade": 1, "out_of_grade": false},
+          {"char": "生", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "今年",
+        "reading": "ことし",
+        "kanji_info": [
+          {"char": "今", "grade": 2, "out_of_grade": true},
+          {"char": "年", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "一年中",
+        "reading": "いちねんじゅう",
+        "kanji_info": [
+          {"char": "一", "grade": 1, "out_of_grade": false},
+          {"char": "年", "grade": 1, "out_of_grade": false},
+          {"char": "中", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "白": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "白い",
+        "reading": "しろい",
+        "kanji_info": [
+          {"char": "白", "grade": 1, "out_of_grade": false},
+          {"char": "い", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "白糸",
+        "reading": "しらいと",
+        "kanji_info": [
+          {"char": "白", "grade": 1, "out_of_grade": false},
+          {"char": "糸", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "白石",
+        "reading": "しらいし",
+        "kanji_info": [
+          {"char": "白", "grade": 1, "out_of_grade": false},
+          {"char": "石", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "八": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "八日",
+        "reading": "ようか",
+        "kanji_info": [
+          {"char": "八", "grade": 1, "out_of_grade": false},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "八月",
+        "reading": "はちがつ",
+        "kanji_info": [
+          {"char": "八", "grade": 1, "out_of_grade": false},
+          {"char": "月", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "八つ",
+        "reading": "やっつ",
+        "kanji_info": [
+          {"char": "八", "grade": 1, "out_of_grade": false},
+          {"char": "つ", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "八十",
+        "reading": "はちじゅう",
+        "kanji_info": [
+          {"char": "八", "grade": 1, "out_of_grade": false},
+          {"char": "十", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "百": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "百円",
+        "reading": "ひゃくえん",
+        "kanji_info": [
+          {"char": "百", "grade": 1, "out_of_grade": false},
+          {"char": "円", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "三百",
+        "reading": "さんびゃく",
+        "kanji_info": [
+          {"char": "三", "grade": 1, "out_of_grade": false},
+          {"char": "百", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "五百",
+        "reading": "ごひゃく",
+        "kanji_info": [
+          {"char": "五", "grade": 1, "out_of_grade": false},
+          {"char": "百", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "文": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "文字",
+        "reading": "もじ",
+        "kanji_info": [
+          {"char": "文", "grade": 1, "out_of_grade": false},
+          {"char": "字", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "作文",
+        "reading": "さくぶん",
+        "kanji_info": [
+          {"char": "作", "grade": 2, "out_of_grade": true},
+          {"char": "文", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "天文",
+        "reading": "てんもん",
+        "kanji_info": [
+          {"char": "天", "grade": 1, "out_of_grade": false},
+          {"char": "文", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "木": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "木曜日",
+        "reading": "もくようび",
+        "kanji_info": [
+          {"char": "木", "grade": 1, "out_of_grade": false},
+          {"char": "曜", "grade": 2, "out_of_grade": true},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "草木",
+        "reading": "くさき",
+        "kanji_info": [
+          {"char": "草", "grade": 1, "out_of_grade": false},
+          {"char": "木", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "大木",
+        "reading": "たいぼく",
+        "kanji_info": [
+          {"char": "大", "grade": 1, "out_of_grade": false},
+          {"char": "木", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "木村",
+        "reading": "きむら",
+        "kanji_info": [
+          {"char": "木", "grade": 1, "out_of_grade": false},
+          {"char": "村", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "本": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "本日",
+        "reading": "ほんじつ",
+        "kanji_info": [
+          {"char": "本", "grade": 1, "out_of_grade": false},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "日本",
+        "reading": "にほん",
+        "kanji_info": [
+          {"char": "日", "grade": 1, "out_of_grade": false},
+          {"char": "本", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "一本",
+        "reading": "いっぽん",
+        "kanji_info": [
+          {"char": "一", "grade": 1, "out_of_grade": false},
+          {"char": "本", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "本名",
+        "reading": "ほんみょう",
+        "kanji_info": [
+          {"char": "本", "grade": 1, "out_of_grade": false},
+          {"char": "名", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "名": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "名前",
+        "reading": "なまえ",
+        "kanji_info": [
+          {"char": "名", "grade": 1, "out_of_grade": false},
+          {"char": "前", "grade": 2, "out_of_grade": true}
+        ]
+      },
+      {
+        "word": "名字",
+        "reading": "みょうじ",
+        "kanji_info": [
+          {"char": "名", "grade": 1, "out_of_grade": false},
+          {"char": "字", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "本名",
+        "reading": "ほんみょう",
+        "kanji_info": [
+          {"char": "本", "grade": 1, "out_of_grade": false},
+          {"char": "名", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "目": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "目玉",
+        "reading": "めだま",
+        "kanji_info": [
+          {"char": "目", "grade": 1, "out_of_grade": false},
+          {"char": "玉", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "一つ目",
+        "reading": "ひとつめ",
+        "kanji_info": [
+          {"char": "一", "grade": 1, "out_of_grade": false},
+          {"char": "つ", "grade": 0, "out_of_grade": false},
+          {"char": "目", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "目先",
+        "reading": "めさき",
+        "kanji_info": [
+          {"char": "目", "grade": 1, "out_of_grade": false},
+          {"char": "先", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "立": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "立つ",
+        "reading": "たつ",
+        "kanji_info": [
+          {"char": "立", "grade": 1, "out_of_grade": false},
+          {"char": "つ", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "夕立",
+        "reading": "ゆうだち",
+        "kanji_info": [
+          {"char": "夕", "grade": 1, "out_of_grade": false},
+          {"char": "立", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "国立",
+        "reading": "こくりつ",
+        "kanji_info": [
+          {"char": "国", "grade": 2, "out_of_grade": true},
+          {"char": "立", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "力": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "力士",
+        "reading": "りきし",
+        "kanji_info": [
+          {"char": "力", "grade": 1, "out_of_grade": false},
+          {"char": "士", "grade": 4, "out_of_grade": true}
+        ]
+      },
+      {
+        "word": "水力",
+        "reading": "すいりょく",
+        "kanji_info": [
+          {"char": "水", "grade": 1, "out_of_grade": false},
+          {"char": "力", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "人力",
+        "reading": "じんりき",
+        "kanji_info": [
+          {"char": "人", "grade": 1, "out_of_grade": false},
+          {"char": "力", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "林": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "森林",
+        "reading": "しんりん",
+        "kanji_info": [
+          {"char": "森", "grade": 1, "out_of_grade": false},
+          {"char": "林", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "竹林",
+        "reading": "ちくりん",
+        "kanji_info": [
+          {"char": "竹", "grade": 1, "out_of_grade": false},
+          {"char": "林", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "山林",
+        "reading": "さんりん",
+        "kanji_info": [
+          {"char": "山", "grade": 1, "out_of_grade": false},
+          {"char": "林", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  },
+  "六": {
+    "grade": 1,
+    "words": [
+      {
+        "word": "六日",
+        "reading": "むいか",
+        "kanji_info": [
+          {"char": "六", "grade": 1, "out_of_grade": false},
+          {"char": "日", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "六月",
+        "reading": "ろくがつ",
+        "kanji_info": [
+          {"char": "六", "grade": 1, "out_of_grade": false},
+          {"char": "月", "grade": 1, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "六つ",
+        "reading": "むっつ",
+        "kanji_info": [
+          {"char": "六", "grade": 1, "out_of_grade": false},
+          {"char": "つ", "grade": 0, "out_of_grade": false}
+        ]
+      },
+      {
+        "word": "六十",
+        "reading": "ろくじゅう",
+        "kanji_info": [
+          {"char": "六", "grade": 1, "out_of_grade": false},
+          {"char": "十", "grade": 1, "out_of_grade": false}
+        ]
+      }
+    ]
+  }
+}
